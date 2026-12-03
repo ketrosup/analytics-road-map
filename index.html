@@ -168,6 +168,11 @@
     padding: 18px 22px; margin: 22px 0; font-size: 16px; color: var(--ink);
   }
   .callout b { display: block; margin-bottom: 4px; font-size: 17px; color: #0b3d6e; }
+  .start-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+  .start-card { background: #fff; border-radius: 16px; padding: 22px; box-shadow: var(--shadow); border-top: 6px solid var(--c); }
+  .start-num { width: 36px; height: 36px; border-radius: 50%; background: var(--c); color: #fff; font-weight: 800; display: grid; place-items: center; margin-bottom: 10px; }
+  .start-card h3 { margin: 0 0 8px; font-size: 18px; color: var(--ink); }
+  .start-card p { margin: 0; font-size: 14.5px; }
   .next-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; }
   .next-card { background: #fff; border-radius: 16px; box-shadow: var(--shadow); overflow: hidden; }
   .next-head { padding: 22px 24px; color: #fff; }
@@ -223,7 +228,35 @@
 
 <div class="wrap">
 
-  <section>
+  <section style="padding-top:48px">
+    <div class="eyebrow">Start here</div>
+    <h2>Read this before you plan anything</h2>
+    <p class="sub">Four points that change how you should read every storyboard on this page.</p>
+    <div class="start-grid">
+      <div class="start-card" style="--c:#0b3d6e">
+        <div class="start-num">1</div>
+        <h3>Data is very flexible</h3>
+        <p>A computer science or STEM degree opens many doors, but data work also takes non-STEM people with strong SQL, Excel, a BI tool and a portfolio.</p>
+      </div>
+      <div class="start-card" style="--c:#c98b1f">
+        <div class="start-num">2</div>
+        <h3>The tech space is very broad</h3>
+        <p>Software, analytics, engineering, BI and data science are different jobs. Pick the one you want, then check what it asks for.</p>
+      </div>
+      <div class="start-card" style="--c:#b3262e">
+        <div class="start-num">3</div>
+        <h3>Some areas need a degree</h3>
+        <p>Actuarial science and quantitative analysis are strict. They usually need a STEM degree, strong maths and formal exams. A non-STEM route is much harder there.</p>
+      </div>
+      <div class="start-card" style="--c:#0f766e">
+        <div class="start-num">4</div>
+        <h3>Speak to someone already in the field</h3>
+        <p>Ask 2 or 3 people doing the job you want: what they hire for, how they got in, and what they would do with 12 months. LinkedIn, meetups and company talks are good places to start.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
     <div class="eyebrow">Step 1</div>
     <h2>Meet the three</h2>
     <p class="sub">Fictional characters built from common South African paths. Each has a different head start, and a different set of gaps to close.</p>
@@ -271,6 +304,7 @@
     <p class="legend">These are general patterns, not confirmed hiring rules for any named company. Check each employer's current requirements before you plan around them.</p>
     <div class="callout">
       <b>A degree is a signal, not a guarantee.</b>
+      A computer science degree covers programming, databases, maths, algorithms and some engineering and IT skills. Name these on your CV and show them in projects.
       A degree does not get you a job on its own. Where you studied shapes how well you code. Check whether the programme has programming projects in every year, SQL, databases and statistics taught with real data, and a final-year project you can show. After a bootcamp or self-study, your projects become the experience employers test. A degree plus real projects is the strongest mix.
     </div>
     <div class="callout">
@@ -515,7 +549,7 @@
     {
       key: "Thandi", color: "#0b3d6e", letter: "T",
       tag: "BSc Computer Science, age 22, just graduated",
-      facts: [["Head start", "Python, databases, basic statistics"], ["Missing", "BI tools, business context, cloud"], ["Fastest route", "Portfolio plus graduate or junior role"], ["Pay", "Check PNet / Indeed for current ZAR ranges"]],
+      facts: [["Head start", "Programming, databases, maths, algorithms, some engineering and IT"], ["Missing", "BI tools, business context, cloud"], ["Fastest route", "Portfolio plus graduate or junior role"], ["Pay", "Check PNet / Indeed for current ZAR ranges"]],
       meters: [["Technical", 85], ["Business", 35], ["Tools", 50], ["Portfolio", 40]],
       scenes: [
         { title: "Graduation", pose: "books", shift: -6, time: "Months 0 to 3",
